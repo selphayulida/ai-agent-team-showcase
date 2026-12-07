@@ -1,7 +1,7 @@
-# AI Agent Team — a five-agent team for a digital-products business
+# AI Agent Team — a five-agent team for a digital-product pilot
 
 In November 2026 I designed and ran a five-agent AI team for SY Digital
-Nest, my digital-products business (workbooks, planners and journals sold on
+Nest, my digital-product pilot (workbooks, planners and journals listed on
 Gumroad, marketed on Pinterest). Each agent had a defined role, a named
 personality, and a reporting line, with an independent QA gate whose verdict
 could not be overruled. I coordinated the team through Dom, my Chief of Staff,
