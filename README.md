@@ -28,7 +28,7 @@ Plus an independent GPT advisor feeding research in from outside the team.
 brief → research → draft → independent QA → publish, with decisions logged at
 each step. Nothing went out without human review. See [workflow.md](workflow.md).
 
-## What it produced (21–26 Nov 2026)
+## What it produced
 
 - A Pinterest gap analysis and a revenue model for the December sales target
 - Etsy market research for an Indonesia-based shop
